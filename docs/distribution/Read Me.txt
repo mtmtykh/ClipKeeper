@@ -1,0 +1,48 @@
+ClipKeeper 1.0 — How to install
+
+ClipKeeper keeps a history of what you copy so you can pick and paste it later.
+It also has features for research work: turning formulas into LaTeX, fetching BibTeX from a DOI, fixing PDF line breaks, and more.
+Everything you copy is stored only on your Mac.
+The app follows your Mac’s language (English or Japanese).
+
+■ Requirements
+- macOS 15.2 or later
+- Apple silicon (M1 or later) or Intel Mac
+  (Not yet tested on a real Intel Mac. Please let me know if something doesn’t work.)
+
+■ Install
+1. Drag ClipKeeper into the “アプリケーション Applications” folder next to it.
+2. Open ClipKeeper from the Applications folder.
+3. If you see “can’t be opened” or “can’t be verified”, click Done.
+4. Open System Settings → Privacy & Security, scroll down, and click “Open Anyway”.
+5. Click Open again to launch it.
+You only need steps 3–5 the first time.
+Once it’s running, the ClipKeeper icon appears in the menu bar at the top right.
+
+■ Permissions
+The app asks for permissions when it starts.
+In System Settings → Privacy & Security, turn on ClipKeeper in these three:
+- Accessibility: to paste the selected item into other apps
+- Input Monitoring: to notice while ⌘⇧ is held and when it’s released
+- Screen Recording: to read text on screen and for the color picker
+If you skip one, only that feature stops; everything else works.
+You can check them in ClipKeeper Settings → Permissions.
+
+■ Basics
+- ⌘⇧V: opens your history. Release to paste the top item
+- Hold ⌘⇧ and press V: move down one item each press. Release to paste the selected item
+- Hold ⌘⇧ and press Space: keep the history open without pasting. Type to search
+- With the history open, ⌘1–⌘9 paste items 1–9 from the top
+See “Cheat Sheet.pdf” in this disk image for all shortcuts.
+You can change shortcuts in Settings → Shortcuts.
+
+■ Features that use the network
+Only these connect to the internet, and each can be turned off in Settings:
+- Fetching page titles and icons for URLs
+- Fetching BibTeX from DOI or arXiv IDs
+- Reading formulas with Gemini (only if you enter your own Google API key; off at first)
+Copies from password managers are not recorded.
+
+■ Quitting and removing
+Menu bar icon → Quit ClipKeeper.
+To remove it, move ClipKeeper from the Applications folder to the Trash.

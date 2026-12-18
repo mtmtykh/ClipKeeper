@@ -1,0 +1,6532 @@
+{
+  "sourceLanguage" : "ja",
+  "strings" : {
+    "" : {
+
+    },
+    "　└ 離すとき" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "  └ on release"
+          }
+        }
+      }
+    },
+    "・iCloud Drive の同期ファイル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• The iCloud Drive sync file"
+          }
+        }
+      }
+    },
+    "・スニペットの書き出しファイル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Exported snippet files"
+          }
+        }
+      }
+    },
+    "・画像の本体ファイル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Image files"
+          }
+        }
+      }
+    },
+    "，．" : {
+
+    },
+    "，。" : {
+
+    },
+    "、" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ", "
+          }
+        }
+      }
+    },
+    "、。" : {
+
+    },
+    "（スニペットがありません）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(No snippets)"
+          }
+        }
+      }
+    },
+    "（混雑のため %@ で）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " (using %@ due to load)"
+          }
+        }
+      }
+    },
+    "（自信なし）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " (low confidence)"
+          }
+        }
+      }
+    },
+    "（題名なし）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(untitled)"
+          }
+        }
+      }
+    },
+    "[auth] 筆頭著者の姓、[Auth] 先頭を大文字、[year] 年、[title] 題名の最初の語、[Title]、[shorttitle] 題名の最初の3語" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "[auth] first author’s surname, [Auth] capitalized, [year] year, [title] first word of the title, [Title], [shorttitle] first three words of the title"
+          }
+        }
+      }
+    },
+    "{{宛名}} のように書くと、貼る直前に入力欄が出ます。上のボタンでも入れられます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Write {{name}} to get an input field right before pasting. You can also insert one with the buttons above."
+          }
+        }
+      }
+    },
+    "「%@」に割り当てる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assign to “%@”"
+          }
+        }
+      }
+    },
+    "「%@」の許可が必要です" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” permission is required"
+          }
+        }
+      }
+    },
+    "「%@」を変える" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change “%@”"
+          }
+        }
+      }
+    },
+    "「429」や「回数の上限」と出る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You see “429” or a usage limit message"
+          }
+        }
+      }
+    },
+    "「API キーを作成」が押せない" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Create API key” is disabled"
+          }
+        }
+      }
+    },
+    "「プロジェクトの作成に失敗しました」と出る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You see “Failed to create project”"
+          }
+        }
+      }
+    },
+    "「入力監視」の許可が必要です。パネルでは ⌘E で選んだ項目を編集できます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Monitoring permission is required. In the panel, ⌘E edits the selected item."
+          }
+        }
+      }
+    },
+    "「強制終了」と重なります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflicts with Force Quit."
+          }
+        }
+      }
+    },
+    "「押したまま選んで貼る」で、キーを押している間と離した瞬間を見張るために使います。⌘C の2回押しの判定にも使います。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used by hold-to-select to watch while keys are held and the moment they’re released. Also used to detect ⌘C pressed twice."
+          }
+        }
+      }
+    },
+    "「押したまま選んで貼る」で、キーを押している間と離した瞬間を見張るために使います。⌘C の2回押しの判定にも使います（第5段階）。" : {
+
+    },
+    "「混雑」や「503」と出る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You see “busy” or “503”"
+          }
+        }
+      }
+    },
+    "「画像処理」での数式の読み取りは、学習済みモデルを使わず、画像処理と字形の見本合わせで行います。TeX で組んだ数式（Latin Modern）に強く、手書きや込み入った式は苦手です。もう一方の形は履歴に残り、%@ で貼れます。パネルで履歴の画像を選んで %@ か %@ を押すと、画像の中の数式を読んで貼ります（ほかの道具で撮った数式の画像にも使えます）。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Image processing” reads formulas without a trained model, using image processing and glyph template matching. It works well on TeX-typeset formulas (Latin Modern) and poorly on handwriting or complex formulas. The other form stays in history and can be pasted with %@. Select an image in the panel and press %@ or %@ to read and paste the formula in it (also works for formula images from other tools)."
+          }
+        }
+      }
+    },
+    "「種類で絞り込む」のあとに押すキーです。修飾キーは使いません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keys pressed after “Filter by type”. No modifier keys."
+          }
+        }
+      }
+    },
+    "「項目を消す」には修飾キーを含めてください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Delete item” must include a modifier key."
+          }
+        }
+      }
+    },
+    "\\[ … \\]" : {
+
+    },
+    "\\cite{…} にして貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste as \\cite{…}"
+          }
+        }
+      }
+    },
+    "\\qty{10}{mm}（siunitx）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\qty{10}{mm} (siunitx)"
+          }
+        }
+      }
+    },
+    "%.2f 秒" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%.2f s"
+          }
+        }
+      }
+    },
+    "%@ — %@ %@ %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ — %2$@ %3$@ %4$@"
+          }
+        }
+      }
+    },
+    "%@ で切り替え" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch with %@"
+          }
+        }
+      }
+    },
+    "%@ で数式にするには: 貼った文を選んで ⌃= → 数式タブで「LaTeX」→「変換」→「表示形式」" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To make it an equation in %@: select the pasted text, press ⌃=, choose “LaTeX” on the Equation tab, then Convert → Professional"
+          }
+        }
+      }
+    },
+    "%@ で数式にするには: 貼った文を選んで ⌃= →「変換」→「表示形式」" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To make it an equation in %@: select the pasted text, press ⌃=, then Convert → Professional"
+          }
+        }
+      }
+    },
+    "%@ にすると「%@」と重なります。どちらを残しますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ is also used by “%2$@”. Which one do you want to keep?"
+          }
+        }
+      }
+    },
+    "%@ のあと" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After %@"
+          }
+        }
+      }
+    },
+    "%@ のあとに種類のキー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, then a type key"
+          }
+        }
+      }
+    },
+    "%@ は「%@」にも割り当てられています" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ is also assigned to “%2$@”"
+          }
+        }
+      }
+    },
+    "%@ は「%@」にも割り当てられています。どちらを残しますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ is also assigned to “%2$@”. Which one do you want to keep?"
+          }
+        }
+      }
+    },
+    "%@ は「%@」に使われています。「%@」を %@ にして入れ替えますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ is used by “%2$@”. Swap them and give “%3$@” %4$@?"
+          }
+        }
+      }
+    },
+    "%@ は押したまま選ぶ操作で使うので、割り当てられません" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ is used by hold-to-select and can’t be assigned"
+          }
+        }
+      }
+    },
+    "%@ をコピーしました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied %@"
+          }
+        }
+      }
+    },
+    "%@ をコピーしました%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied %@%@"
+          }
+        }
+      }
+    },
+    "%@ を離す" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release %@"
+          }
+        }
+      }
+    },
+    "%@ 押したまま %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold %@, press %@"
+          }
+        }
+      }
+    },
+    "%@ 時点の割り当て" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bindings as of %@"
+          }
+        }
+      }
+    },
+    "%@ 画像 ／ %@ 数式" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ image / %@ formula"
+          }
+        }
+      }
+    },
+    "%@（%lld）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (%lld)"
+          }
+        }
+      }
+    },
+    "%@（この Mac では書き出せません）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (can’t export on this Mac)"
+          }
+        }
+      }
+    },
+    "%@（初期値 %@）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ (default: %2$@)"
+          }
+        }
+      }
+    },
+    "%@%@ 1 回" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@%@ once"
+          }
+        }
+      }
+    },
+    "%@＋クリック" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@+click"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld 件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items"
+          }
+        }
+      }
+    },
+    "%lld 件の文献を読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loaded %lld references"
+          }
+        }
+      }
+    },
+    "%lld 件は取れませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t fetch %lld"
+          }
+        }
+      }
+    },
+    "%lld 件を選択中" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld selected"
+          }
+        }
+      }
+    },
+    "%lld 件消しました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleted %lld items"
+          }
+        }
+      }
+    },
+    "%lld 個のモデルが使えます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld models available"
+          }
+        }
+      }
+    },
+    "%lld 回" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
+    },
+    "%lld 文字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld characters"
+          }
+        }
+      }
+    },
+    "%lld 文字をコピーしました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied %lld characters"
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+
+    },
+    "%lld°" : {
+
+    },
+    "%lld×%lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld×%2$lld"
+          }
+        }
+      }
+    },
+    "%lld×%lld px" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld×%2$lld px"
+          }
+        }
+      }
+    },
+    "%lld×%lld px・%@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld×%2$lld px・%3$@"
+          }
+        }
+      }
+    },
+    "%lld分前" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldm ago"
+          }
+        }
+      }
+    },
+    "%lld日前" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldd ago"
+          }
+        }
+      }
+    },
+    "%lld時間前" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldh ago"
+          }
+        }
+      }
+    },
+    "•" : {
+
+    },
+    "＋" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+"
+          }
+        }
+      }
+    },
+    "×" : {
+
+    },
+    "<code>{{クリップボード}}</code>" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "<code>{{clipboard}}</code>"
+          }
+        }
+      }
+    },
+    "<code>{{宛名:田中}}</code>" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "<code>{{Name:Smith}}</code>"
+          }
+        }
+      }
+    },
+    "<code>{{宛名}}</code>" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "<code>{{Name}}</code>"
+          }
+        }
+      }
+    },
+    "<code>{{日付:yyyy/MM/dd}}</code>" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "<code>{{date:yyyy-MM-dd}}</code>"
+          }
+        }
+      }
+    },
+    "<code>{{時刻:HH:mm}}</code>" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "<code>{{time:HH:mm}}</code>"
+          }
+        }
+      }
+    },
+    "⌃⌘C の色のスポイトで取った色を、この形式でコピーします。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colors picked with the ⌃⌘C color picker are copied in this format."
+          }
+        }
+      }
+    },
+    "⌃⌘S で範囲を選び、⌥ を押しながら離したとき（画面の数式をコピー）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you select an area with ⌃⌘S and release while holding ⌥ (copy on-screen formula)"
+          }
+        }
+      }
+    },
+    "⌃⌘S で範囲を選んで離すとき、何も押さなければ文字、⇧ を押していれば画像、⌥ を押していれば数式としてコピーします。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you release a ⌃⌘S selection, it copies text by default, an image if ⇧ is held, or a formula if ⌥ is held."
+          }
+        }
+      }
+    },
+    "⌘ コマンド　⇧ シフト　⌥ オプション　⌃ コントロール　⏎ リターン　⇥ タブ　⌫ デリート" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘ Cmd  ⇧ Shift  ⌥ Opt  ⌃ Ctrl  ⏎ Return  ⇥ Tab  ⌫ Delete"
+          }
+        }
+      }
+    },
+    "⌘⇧ を押したまま V で選び、このキーを押すと、その形ですぐ貼ります。左手で ⌘⇧ を押したまま右手で押せるよう、初期値は右手側のキーにしています。押したまま選んでいる間だけ効くので、ほかのアプリの ⌘⇧ のキーとはぶつかりません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold ⌘⇧, choose with V, then press one of these keys to paste immediately in that form. Defaults are right-hand keys so you can keep holding ⌘⇧ with your left hand. They only work while hold-selecting, so they don’t clash with other apps’ ⌘⇧ shortcuts."
+          }
+        }
+      }
+    },
+    "⌘C を続けて2回押したら編集画面を開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open the editor when ⌘C is pressed twice"
+          }
+        }
+      }
+    },
+    "⌘R でブラウザで開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘R opens in browser"
+          }
+        }
+      }
+    },
+    "⌘V をほかのアプリへ送って貼り付けるために使います。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used to send ⌘V to other apps to paste."
+          }
+        }
+      }
+    },
+    "⚠️ この方法では、選んだ範囲の画像が Google に送られます。未発表の論文や秘密の資料には使わないでください。キーは Google AI Studio で作れ、このキーはキーチェーンに置きます（設定の書き出しには入りません）。無料枠は1日の回数が限られています（Flash でおよそ 20 回、Flash-Lite でおよそ 500 回という情報があります）。上限に達したときや通信に失敗したときは、自動でこの Mac の画像処理で読みます。" : {
+
+    },
+    "$ … $" : {
+
+    },
+    "1 つ上へ" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Up one"
+          }
+        }
+      }
+    },
+    "1 つ下へ" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Down one"
+          }
+        }
+      }
+    },
+    "1 件ずつ選択" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggle one item"
+          }
+        }
+      }
+    },
+    "1 回だけ押して離したときも、1 つ目を貼ります。貼らずにパネルを開いておくには、押したまま「パネルを開いたまま」のキー（初期値は Space）を押します。オフにすると、1 回だけ押して離したときはパネルが開いたままになります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A single press and release also pastes the first item. To keep the panel open without pasting, press the “Keep panel open” key (Space by default) while holding. When off, a single press and release leaves the panel open."
+          }
+        }
+      }
+    },
+    "1 式にかかる時間: この Mac では 0.1 秒ほど、Gemini では 1〜7 秒ほど" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time per formula: about 0.1 s on this Mac, about 1–7 s with Gemini"
+          }
+        }
+      }
+    },
+    "1か月" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 month"
+          }
+        }
+      }
+    },
+    "1年" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 year"
+          }
+        }
+      }
+    },
+    "1日" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 day"
+          }
+        }
+      }
+    },
+    "1週間" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 week"
+          }
+        }
+      }
+    },
+    "2回と見なす間隔" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Double-press interval"
+          }
+        }
+      }
+    },
+    "3か月" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 months"
+          }
+        }
+      }
+    },
+    "10 mm" : {
+
+    },
+    "10\\,\\mathrm{mm}" : {
+
+    },
+    "18 歳以上の個人の Google アカウント（Gmail）を使ってください。18 歳未満のアカウントでは Google AI Studio を使えません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a personal Google account (Gmail) for someone 18 or older. Accounts under 18 can’t use Google AI Studio."
+          }
+        }
+      }
+    },
+    "aistudio.google.com/api-keys" : {
+
+    },
+    "API キー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API key"
+          }
+        }
+      }
+    },
+    "API キーについて詳しく" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About API keys"
+          }
+        }
+      }
+    },
+    "API キーや秘密鍵、カード番号らしい文を記録しない" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Don’t record text that looks like API keys, private keys, or card numbers"
+          }
+        }
+      }
+    },
+    "BibTeX" : {
+
+    },
+    "BibTeX として読めませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t read it as BibTeX"
+          }
+        }
+      }
+    },
+    "BibTeX の整形" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidy BibTeX"
+          }
+        }
+      }
+    },
+    "BibTeX を整えて貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste tidied BibTeX"
+          }
+        }
+      }
+    },
+    "ClipKeeper キー早見表" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeeper Cheat Sheet"
+          }
+        }
+      }
+    },
+    "ClipKeeper キー早見表.pdf" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeeper Cheat Sheet.pdf"
+          }
+        }
+      }
+    },
+    "ClipKeeper で書き出した JSON か、Clipy で書き出した XML を選んでください" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a JSON file exported from ClipKeeper or an XML file exported from Clipy"
+          }
+        }
+      }
+    },
+    "ClipKeeper の設定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeeper Settings"
+          }
+        }
+      }
+    },
+    "ClipKeeper を終了" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit ClipKeeper"
+          }
+        }
+      }
+    },
+    "ClipKeeper（一時履歴モード）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeeper (temporary history mode)"
+          }
+        }
+      }
+    },
+    "ClipKeeper（入力監視が未許可）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeeper (Input Monitoring not allowed)"
+          }
+        }
+      }
+    },
+    "Clipy から読み込みました（フォルダ %lld、スニペット %lld）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imported from Clipy (%1$lld folders, %2$lld snippets)"
+          }
+        }
+      }
+    },
+    "Dock にアイコンを出す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show icon in Dock"
+          }
+        }
+      }
+    },
+    "DOI や arXiv の番号から BibTeX を取る（doi.org につなぐ）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fetch BibTeX from DOI or arXiv IDs (connects to doi.org)"
+          }
+        }
+      }
+    },
+    "DOI や arXiv の番号が見つかりませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No DOI or arXiv ID found"
+          }
+        }
+      }
+    },
+    "DOI・arXiv から BibTeX を貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste BibTeX from DOI/arXiv"
+          }
+        }
+      }
+    },
+    "Enter でファイルとして貼り付け、ドラッグでほかのアプリへ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter pastes as a file; drag to another app"
+          }
+        }
+      }
+    },
+    "Enter で登録、Esc でやめる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter to save, Esc to cancel"
+          }
+        }
+      }
+    },
+    "Esc でやめる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esc to cancel"
+          }
+        }
+      }
+    },
+    "Finder で開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show in Finder"
+          }
+        }
+      }
+    },
+    "Gemini API（画像を Google に送る）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemini API (sends the image to Google)"
+          }
+        }
+      }
+    },
+    "Gemini が混雑しているので、この Mac で読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemini is busy, so it was read on this Mac"
+          }
+        }
+      }
+    },
+    "Gemini で読みました（今日 \\(GeminiUsage.today) 回目）" : {
+
+    },
+    "Gemini で読みました%@（今日 %lld 回目）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read with Gemini%@ (%lld today)"
+          }
+        }
+      }
+    },
+    "Gemini で読めなかったので、この Mac で読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemini couldn’t read it, so it was read on this Mac"
+          }
+        }
+      }
+    },
+    "Gemini の API キーについて" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About the Gemini API key"
+          }
+        }
+      }
+    },
+    "Gemini のキーがないので、この Mac で読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Gemini key, so it was read on this Mac"
+          }
+        }
+      }
+    },
+    "Gemini のキーが使えないので、この Mac で読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Gemini key didn’t work, so it was read on this Mac"
+          }
+        }
+      }
+    },
+    "Gemini の回数の上限に達したので、この Mac で読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemini’s usage limit was reached, so it was read on this Mac"
+          }
+        }
+      }
+    },
+    "Gemini を使うには、Google の API キー（無料で作れます）が必要です。数式の画像を Google に送って読ませるために使います。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemini needs a Google API key (free to create). It’s used to send formula images to Google for reading."
+          }
+        }
+      }
+    },
+    "Google AI Studio でキーを作る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a key in Google AI Studio"
+          }
+        }
+      }
+    },
+    "Google AI Studio を開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Google AI Studio"
+          }
+        }
+      }
+    },
+    "Google Cloud コンソールでプロジェクトを作る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a project in the Google Cloud console"
+          }
+        }
+      }
+    },
+    "Google アカウントの生年月日を確かめ、年齢の確認を済ませてください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check the birth date on your Google account and complete age verification."
+          }
+        }
+      }
+    },
+    "Google 側が混んでいます。このアプリは数秒待って送り直し、それでも読めなければ別のモデルに替えます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Google’s servers are busy. The app waits a few seconds and retries, then switches to another model if needed."
+          }
+        }
+      }
+    },
+    "Google、OpenAI、Anthropic、GitHub、AWS、Slack、Stripe のキー、秘密鍵、JWT、カード番号（検査の数字が合うもの）の形を見分けます。形のはっきりしたものだけを見るので、ふつうのパスワードは見分けられません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detects the shapes of Google, OpenAI, Anthropic, GitHub, AWS, Slack, and Stripe keys, private keys, JWTs, and card numbers (with a valid check digit). Only clearly shaped secrets are detected, so ordinary passwords are not."
+          }
+        }
+      }
+    },
+    "HEX" : {
+
+    },
+    "HSL" : {
+
+    },
+    "iCloud Drive が見つかりません。システム設定で iCloud Drive をオンにしてください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud Drive not found. Turn on iCloud Drive in System Settings."
+          }
+        }
+      }
+    },
+    "iCloud Drive での同期" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync with iCloud Drive"
+          }
+        }
+      }
+    },
+    "iCloud Drive に置くファイル（iCloud Drive/ClipKeeper/snippets.json）は、このアプリでは暗号化されません。人に見られて困る文は入れないでください。同期するのはスニペットだけで、履歴は同期しません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file stored in iCloud Drive (iCloud Drive/ClipKeeper/snippets.json) is not encrypted by this app. Don’t put sensitive text in it. Only snippets sync; history does not."
+          }
+        }
+      }
+    },
+    "JSON の形です。画像も中に入ります。読み込むと、同じスニペットは新しいほうを残して合わせます。書き出したファイルは暗号化されません。" : {
+
+    },
+    "JSON の形です。画像も中に入ります。読み込むときに同じスニペットがあれば、新しいほうを残します。書き出したファイルは暗号化されません。" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved as JSON, including images. When importing, the newer copy of a matching snippet is kept. Exported files are not encrypted."
+          }
+        }
+      }
+    },
+    "LaTeX" : {
+
+    },
+    "LaTeX にして貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste as LaTeX"
+          }
+        }
+      }
+    },
+    "LaTeX を囲む記号" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LaTeX delimiters"
+          }
+        }
+      }
+    },
+    "LaTeX（\\frac{a}{b} など）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LaTeX (e.g. \\frac{a}{b})"
+          }
+        }
+      }
+    },
+    "macOS の画面撮影（⌘⇧3〜6）と重なります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflicts with macOS screenshots (⌘⇧3–6)."
+          }
+        }
+      }
+    },
+    "Markdown のリンク" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown link"
+          }
+        }
+      }
+    },
+    "n 番目を貼り付け" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste item n"
+          }
+        }
+      }
+    },
+    "OKLCH" : {
+
+    },
+    "PDF で書き出す…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export as PDF…"
+          }
+        }
+      }
+    },
+    "PDF の改行と行末のハイフンを直す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fix PDF line breaks and end-of-line hyphens"
+          }
+        }
+      }
+    },
+    "PDF の改行の修正" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fix PDF line breaks"
+          }
+        }
+      }
+    },
+    "PDF の改行を直して貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste with PDF line breaks fixed"
+          }
+        }
+      }
+    },
+    "PDF や文献のアプリ、ブラウザからのコピーだけ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only copies from PDF and reference apps, and browsers"
+          }
+        }
+      }
+    },
+    "px" : {
+
+    },
+    "RGB" : {
+
+    },
+    "Spotlight（⌘Space）と重なります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflicts with Spotlight (⌘Space)."
+          }
+        }
+      }
+    },
+    "Tab で次の欄、Enter で貼り付け、Esc でやめる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tab for next field, Enter to paste, Esc to cancel"
+          }
+        }
+      }
+    },
+    "URL" : {
+
+    },
+    "URL を Markdown のリンクで貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste URL as a Markdown link"
+          }
+        }
+      }
+    },
+    "URL を開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open URL"
+          }
+        }
+      }
+    },
+    "アクセシビリティ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility"
+          }
+        }
+      }
+    },
+    "あとで" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later"
+          }
+        }
+      }
+    },
+    "アプリ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App"
+          }
+        }
+      }
+    },
+    "アプリのバージョン" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App version"
+          }
+        }
+      }
+    },
+    "アプリのファイルから足す…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add from App File…"
+          }
+        }
+      }
+    },
+    "アプリのファイルから追加…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add from App File…"
+          }
+        }
+      }
+    },
+    "アプリの切り替え（⌘Tab）と重なります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflicts with the app switcher (⌘Tab)."
+          }
+        }
+      }
+    },
+    "アプリの版" : {
+
+    },
+    "ウインドウ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Window"
+          }
+        }
+      }
+    },
+    "うまくいかないとき" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Troubleshooting"
+          }
+        }
+      }
+    },
+    "オンにすると、URL をコピーしたときにそのページへつなぎます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When on, copying a URL connects to that page."
+          }
+        }
+      }
+    },
+    "カーソル位置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At cursor"
+          }
+        }
+      }
+    },
+    "カット" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cut"
+          }
+        }
+      }
+    },
+    "カンマ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comma"
+          }
+        }
+      }
+    },
+    "キー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key"
+          }
+        }
+      }
+    },
+    "キーの割り当てが重なっています" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcut conflict"
+          }
+        }
+      }
+    },
+    "キーの割り当てと除外アプリも初期値に戻ります。履歴は消えません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcuts and excluded apps are also reset. History is kept."
+          }
+        }
+      }
+    },
+    "キーの扱い" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keeping your key safe"
+          }
+        }
+      }
+    },
+    "キーはこの Mac のキーチェーンにだけ保存します。ほかの Mac には同期せず、設定の書き出しにも含めません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key is stored only in this Mac’s Keychain. It isn’t synced to other Macs or included in settings exports."
+          }
+        }
+      }
+    },
+    "キーはパスワードと同じです。人に教えたり、画面共有で見せたりしないでください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Treat the key like a password. Don’t share it or show it while screen sharing."
+          }
+        }
+      }
+    },
+    "キーをキーチェーンに保存しました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved the key to Keychain"
+          }
+        }
+      }
+    },
+    "キーを保存" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save key"
+          }
+        }
+      }
+    },
+    "キーを保存できませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t save the key"
+          }
+        }
+      }
+    },
+    "キーを入れただけでは何も送りません。上の操作をしたときだけ送ります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entering a key sends nothing by itself. Data is sent only when you do the actions above."
+          }
+        }
+      }
+    },
+    "キーを入れなくても、このアプリのほかの機能はすべて使えます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All other features work without a key."
+          }
+        }
+      }
+    },
+    "キーを押してください…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press a key…"
+          }
+        }
+      }
+    },
+    "キーを押して画面の範囲をドラッグで選ぶと、その中の文字を読み取ってコピーし、履歴にも入れます。「画面収録」の許可が必要です。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press the shortcut and drag to select an area of the screen; the text in it is read, copied, and added to history. Requires Screen Recording permission."
+          }
+        }
+      }
+    },
+    "キーを消しました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleted the key"
+          }
+        }
+      }
+    },
+    "キーを消す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete key"
+          }
+        }
+      }
+    },
+    "キー操作" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcuts"
+          }
+        }
+      }
+    },
+    "キー早見表" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cheat Sheet"
+          }
+        }
+      }
+    },
+    "キー早見表を書き出せませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t export the cheat sheet"
+          }
+        }
+      }
+    },
+    "キャンセル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "クリップボード" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clipboard"
+          }
+        }
+      }
+    },
+    "クレジットカードの登録はいりません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No credit card required."
+          }
+        }
+      }
+    },
+    "この Mac の中だけで読む方法（画像処理と学習済みモデル）は、TeX で組んだ形の整った式は正しく読めますが、込み入った式や小さい文字はよく読み間違えます。試した結果は次のとおりです。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reading on this Mac only (image processing and the trained model) handles neatly typeset TeX formulas well, but often misreads complex formulas and small text. Test results:"
+          }
+        }
+      }
+    },
+    "この Mac の学習済みの模型（通信しない）" : {
+
+    },
+    "この Mac の学習済みモデル（通信しない）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trained model on this Mac (no network)"
+          }
+        }
+      }
+    },
+    "この Mac の画像処理（通信しない）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image processing on this Mac (no network)"
+          }
+        }
+      }
+    },
+    "このフォルダにスニペットを追加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Snippet to This Folder"
+          }
+        }
+      }
+    },
+    "このフォルダにはまだスニペットがありません" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No snippets in this folder yet"
+          }
+        }
+      }
+    },
+    "このフォルダに割り当てる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assign to This Folder"
+          }
+        }
+      }
+    },
+    "このフォルダに割り当てると、あちらの割り当ては外れます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you assign it to this folder, the other assignment will be removed."
+          }
+        }
+      }
+    },
+    "このフォルダを開くキー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcut to open this folder"
+          }
+        }
+      }
+    },
+    "このページの設定を初期値に戻しますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset this page’s settings to defaults?"
+          }
+        }
+      }
+    },
+    "このページは、アプリを動かしているときだけ表示できます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This page is available only while the app is running"
+          }
+        }
+      }
+    },
+    "このページを初期値に戻す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset This Page"
+          }
+        }
+      }
+    },
+    "この方法では、選んだ範囲の画像が Google に送られます。未発表の論文や秘密の資料には使わないでください。入れたキーはこの Mac のキーチェーンにだけ保存し、設定の書き出しには含めません。無料枠は1日の回数が限られています（Flash でおよそ 20 回、Flash-Lite でおよそ 500 回という情報があります）。混雑や回数の上限、通信の失敗で読めないときは、待って送り直すか別のモデルに替え、それでも読めなければこの Mac の中で読みます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This method sends the selected image to Google. Don’t use it for unpublished papers or confidential material. Your key is stored only in this Mac’s Keychain and is not included in settings exports. The free tier has a daily limit (reportedly about 20 requests for Flash and about 500 for Flash-Lite). If reading fails because of load, limits, or network errors, the app waits and retries or switches models, and finally reads on this Mac."
+          }
+        }
+      }
+    },
+    "この画像からは文字を読み取れませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No text could be read from this image"
+          }
+        }
+      }
+    },
+    "この設定画面に戻り、「API キー」の欄に貼り付けて「キーを保存」を押します。「使えるモデルを調べる」を押して、使えるモデルの数が出れば、キーは正しく入っています。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come back to this settings page, paste it into the “API key” field, and click “Save key”. Click “Check available models”; if a model count appears, the key works."
+          }
+        }
+      }
+    },
+    "コピー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        }
+      }
+    },
+    "コピーしたときの自動整形" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto-format on copy"
+          }
+        }
+      }
+    },
+    "コピーした文を自動で整える" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically tidy copied text"
+          }
+        }
+      }
+    },
+    "コピーや貼り付けなどの標準のキーと重なります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflicts with standard shortcuts such as copy and paste."
+          }
+        }
+      }
+    },
+    "これらのアプリが前に出ているときのコピーは、内容を読まずに無視します。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copies made while these apps are in front are ignored without reading their content."
+          }
+        }
+      }
+    },
+    "システムに合わせる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Match system"
+          }
+        }
+      }
+    },
+    "システム設定で ClipKeeper をオンにしてください。許可されるまで、この機能だけを止めて、ほかの機能は使えます。選んだ項目はクリップボードに入っているので、⌘V で貼り付けられます。" : {
+
+    },
+    "システム設定で ClipKeeper をオンにしてください。許可されるまではこの機能だけが止まり、ほかの機能は使えます。選んだ項目はクリップボードに入っているので、⌘V で貼り付けられます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on ClipKeeper in System Settings. Until then only this feature is paused; everything else works. The selected item is on the clipboard, so you can paste it with ⌘V."
+          }
+        }
+      }
+    },
+    "システム設定の「一般 > ログイン項目」で許可が必要です。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow it in System Settings > General > Login Items."
+          }
+        }
+      }
+    },
+    "システム設定を開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open System Settings"
+          }
+        }
+      }
+    },
+    "しばらく使っていなかったキーが使えない" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A key you haven’t used for a while stopped working"
+          }
+        }
+      }
+    },
+    "しるしを消したあとは、Finder などから ClipKeeper をもう一度開くと設定が出ます。" : {
+
+    },
+    "スクリーンショット" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screenshot"
+          }
+        }
+      }
+    },
+    "すぐ編集" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quick edit"
+          }
+        }
+      }
+    },
+    "スニペット" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snippets"
+          }
+        }
+      }
+    },
+    "スニペット %lld 件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld snippets"
+          }
+        }
+      }
+    },
+    "スニペットに登録" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save as snippet"
+          }
+        }
+      }
+    },
+    "スニペットのフォルダを開く" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Snippet Folders"
+          }
+        }
+      }
+    },
+    "スニペットの編集" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit Snippets"
+          }
+        }
+      }
+    },
+    "スニペットはまだありません" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No snippets yet"
+          }
+        }
+      }
+    },
+    "スニペットを iCloud Drive で同期する" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync snippets with iCloud Drive"
+          }
+        }
+      }
+    },
+    "スニペットを編集…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit Snippets…"
+          }
+        }
+      }
+    },
+    "スニペットを開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open snippets"
+          }
+        }
+      }
+    },
+    "スニペット追加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Snippet"
+          }
+        }
+      }
+    },
+    "すべて" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All"
+          }
+        }
+      }
+    },
+    "すべてのアプリ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All apps"
+          }
+        }
+      }
+    },
+    "すべての設定を初期値に戻しますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset all settings to defaults?"
+          }
+        }
+      }
+    },
+    "すべての設定を初期値に戻す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset All Settings"
+          }
+        }
+      }
+    },
+    "すべてを選択" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select All"
+          }
+        }
+      }
+    },
+    "すべて初期値に戻す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset All"
+          }
+        }
+      }
+    },
+    "たとえば左の ⌘⇧ を押したまま V で下へ進み、右の ⇧ も足して V を押すと 1 つ上へ戻ります。修飾キーに ⇧ が入っているときだけ効きます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For example, hold left ⌘⇧ and press V to move down; add right ⇧ and press V to move back up. Works only when the modifiers include ⇧."
+          }
+        }
+      }
+    },
+    "タブ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tab"
+          }
+        }
+      }
+    },
+    "タブの切り替え" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch tabs"
+          }
+        }
+      }
+    },
+    "データベースのバージョン" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Database version"
+          }
+        }
+      }
+    },
+    "テキスト" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        }
+      }
+    },
+    "テンプレート：%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Template: %@"
+          }
+        }
+      }
+    },
+    "テンプレート（入力欄なし）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Template (no fields)"
+          }
+        }
+      }
+    },
+    "どこでも" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anywhere"
+          }
+        }
+      }
+    },
+    "とても大きい" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extra large"
+          }
+        }
+      }
+    },
+    "どのアプリにいても、このキーでこのフォルダのスニペットがカーソルの位置に一覧で出ます。1〜9 の数字キーかクリックで選ぶと貼ります。" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In any app, this shortcut shows this folder’s snippets as a list at the pointer. Choose one with 1–9 or a click to paste it."
+          }
+        }
+      }
+    },
+    "どのアプリにいても、このキーでこのフォルダのスニペットがカーソルの位置に一覧で出ます。1〜9 の数字キーかクリックで選ぶと貼ります。⌥ を2回すばやく押すような、修飾キーだけの2回押しも決められます（入力監視の許可が要ります）。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In any app, this shortcut shows this folder’s snippets as a list at the pointer. Choose one with 1–9 or a click to paste it. You can also use a double press of a modifier key alone, such as pressing ⌥ twice quickly (requires Input Monitoring)."
+          }
+        }
+      }
+    },
+    "ドラッグで並べ替え" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag to reorder"
+          }
+        }
+      }
+    },
+    "ドラッグで並べ替えたり、ほかのフォルダへ移したりできます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag to reorder snippets or move them to another folder"
+          }
+        }
+      }
+    },
+    "なし" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
+          }
+        }
+      }
+    },
+    "ハイライト" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Highlight"
+          }
+        }
+      }
+    },
+    "パスワードなどの印が付いた内容を記録しない" : {
+
+    },
+    "パスワードなどの目印が付いた内容を記録しない" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Don’t record content marked as passwords or similar"
+          }
+        }
+      }
+    },
+    "パスワード管理アプリなどが付ける印（ConcealedType、TransientType、AutoGeneratedType）を見て、記録しません。" : {
+
+    },
+    "パスワード管理アプリなどが付ける目印（ConcealedType、TransientType、AutoGeneratedType）を見て、その内容は記録しません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Content carrying markers added by password managers and similar apps (ConcealedType, TransientType, AutoGeneratedType) is not recorded."
+          }
+        }
+      }
+    },
+    "パネル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel"
+          }
+        }
+      }
+    },
+    "パネル: 種類で絞り込み" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel: filter by type"
+          }
+        }
+      }
+    },
+    "パネル: 選択と貼り付け" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel: select and paste"
+          }
+        }
+      }
+    },
+    "パネル: 項目の操作" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel: item actions"
+          }
+        }
+      }
+    },
+    "パネルでは Tab でスニペットのタブに切り替え、Enter で貼ります。履歴の項目は ⌘S でスニペットに登録できます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In the panel, press Tab to switch to the Snippets tab and Enter to paste. Press ⌘S on a history item to save it as a snippet."
+          }
+        }
+      }
+    },
+    "パネルで変換して貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convert and paste from the panel"
+          }
+        }
+      }
+    },
+    "パネルで履歴の画像を選び、数式の形で貼るキー（初期値は ⌃J と ⌃U）を押したとき" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you select an image in the panel and press a formula paste key (⌃J or ⌃U by default)"
+          }
+        }
+      }
+    },
+    "パネルの「最近のファイル」タブに、新しい順に並べます。Enter でファイルとして貼り付け、ドラッグでほかのアプリへ渡せます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listed newest first in the panel’s Recent Files tab. Press Enter to paste as a file, or drag to another app."
+          }
+        }
+      }
+    },
+    "パネルの中だけで効くキー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel-only shortcuts"
+          }
+        }
+      }
+    },
+    "パネルを開いたまま" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep panel open"
+          }
+        }
+      }
+    },
+    "パネルを開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open panel"
+          }
+        }
+      }
+    },
+    "パネル表示 → 離すと貼り付け" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel → paste on release"
+          }
+        }
+      }
+    },
+    "ピン留め" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pin"
+          }
+        }
+      }
+    },
+    "ピン留め %lld 件（↑ で表示）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pinned (↑ to show)"
+          }
+        }
+      }
+    },
+    "ピン留めした項目は、期間と件数に関係なく残ります。古い項目は裏で消します。" : {
+
+    },
+    "ピン留めした項目は期間と件数に関係なく残ります。古い項目は裏で消します。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pinned items are kept regardless of age and count. Old items are removed in the background."
+          }
+        }
+      }
+    },
+    "ピン留めした項目も含みます。消した項目は元に戻せません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Includes pinned items. Deleted items can’t be restored."
+          }
+        }
+      }
+    },
+    "ピン留めした項目を除く、すべての履歴と画像を消します。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deletes all history and images except pinned items."
+          }
+        }
+      }
+    },
+    "ファイル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Files"
+          }
+        }
+      }
+    },
+    "ファイルに保存…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save to File…"
+          }
+        }
+      }
+    },
+    "ファイルはありません（設定の「最近のファイル」でフォルダを選べます）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No files (choose folders in Settings > Recent Files)"
+          }
+        }
+      }
+    },
+    "フォルダ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder"
+          }
+        }
+      }
+    },
+    "フォルダ %lld、スニペット %lld 件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld folders, %2$lld snippets"
+          }
+        }
+      }
+    },
+    "フォルダ「%@」" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder “%@”"
+          }
+        }
+      }
+    },
+    "フォルダ「%@」を削除しますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete folder “%@”?"
+          }
+        }
+      }
+    },
+    "フォルダの中にスニペットを並べ、題名と本文、穴埋めの欄を編集します。Clipy で書き出したスニペット（XML）も読み込めます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organize snippets in folders and edit their titles, text, and fill-in fields. You can also import snippets exported from Clipy (XML)."
+          }
+        }
+      }
+    },
+    "フォルダの切り替え" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch folders"
+          }
+        }
+      }
+    },
+    "フォルダの名前" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder name"
+          }
+        }
+      }
+    },
+    "フォルダを追加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Folder"
+          }
+        }
+      }
+    },
+    "フォルダ追加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Folder"
+          }
+        }
+      }
+    },
+    "ページの題名・アイコン・説明を取る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fetch page title, icon, and description"
+          }
+        }
+      }
+    },
+    "ペースト" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste"
+          }
+        }
+      }
+    },
+    "ほかのアプリが使っているため登録できませんでした。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t register because another app is using it."
+          }
+        }
+      }
+    },
+    "ほかのアプリを使っている間も効きます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Works while you’re using other apps."
+          }
+        }
+      }
+    },
+    "まだ読み取っていない画像" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Images not yet scanned"
+          }
+        }
+      }
+    },
+    "まとめて貼るときの区切り" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Separator for multi-paste"
+          }
+        }
+      }
+    },
+    "むずかしい式 40 問: この Mac の中だけでは 18 問、Gemini では 40 問とも正しく読めた" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "40 hard formulas: 18 correct on this Mac only, all 40 correct with Gemini"
+          }
+        }
+      }
+    },
+    "メニューバーにアイコンを出す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show icon in menu bar"
+          }
+        }
+      }
+    },
+    "メニューバーにしるしを出す" : {
+
+    },
+    "メニューバーのアイコンを消したあとは、Finder などから ClipKeeper をもう一度開くと設定が開きます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you hide the menu bar icon, open ClipKeeper again from Finder to show Settings."
+          }
+        }
+      }
+    },
+    "モザイク" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixelate"
+          }
+        }
+      }
+    },
+    "モデル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model"
+          }
+        }
+      }
+    },
+    "モデルの置き場所を Finder で開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Model Folder in Finder"
+          }
+        }
+      }
+    },
+    "やめる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "やり直す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redo"
+          }
+        }
+      }
+    },
+    "ログイン時に起動する" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launch at login"
+          }
+        }
+      }
+    },
+    "一時履歴モード" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporary history mode"
+          }
+        }
+      }
+    },
+    "一時履歴モードの切り替え" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggle temporary history mode"
+          }
+        }
+      }
+    },
+    "一時履歴モード中：普段の履歴とピン留めは隠れています" : {
+
+    },
+    "一時履歴モード中（普段の履歴とピン留めは隠れています）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporary history mode (regular history and pins are hidden)"
+          }
+        }
+      }
+    },
+    "一般" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        }
+      }
+    },
+    "一覧から外す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from List"
+          }
+        }
+      }
+    },
+    "一覧で %@〜%@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In the list, %@–%@"
+          }
+        }
+      }
+    },
+    "一覧にキーがないときは、右上の「API キーを作成」（英語の画面では Create API key）を押し、次の画面で「キーを作成」を押します。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If no key is listed, click “Create API key” at the top right, then “Create key” on the next screen."
+          }
+        }
+      }
+    },
+    "一覧のキーの横にあるコピーのボタンを押して、キーの文字をコピーします。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click the copy button next to the key in the list to copy it."
+          }
+        }
+      }
+    },
+    "上から n 番目を貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste item n from the top"
+          }
+        }
+      }
+    },
+    "上でフォルダを選んでください" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select a folder above"
+          }
+        }
+      }
+    },
+    "上の修飾キーを押したまま押すと、1つ上へ戻ります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press while holding the modifiers above to move back up one."
+          }
+        }
+      }
+    },
+    "上へ" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Up"
+          }
+        }
+      }
+    },
+    "下の「Google AI Studio を開く」を押し、Google アカウントでログインします。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click “Open Google AI Studio” below and sign in with your Google account."
+          }
+        }
+      }
+    },
+    "下へ" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Down"
+          }
+        }
+      }
+    },
+    "不具合を調べるために" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For troubleshooting"
+          }
+        }
+      }
+    },
+    "不明なアプリ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown app"
+          }
+        }
+      }
+    },
+    "両方の" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both "
+          }
+        }
+      }
+    },
+    "並べるフォルダ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folders to list"
+          }
+        }
+      }
+    },
+    "中のスニペット %lld 件も消えます。元に戻せません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The %lld snippets in it will also be deleted. This can’t be undone."
+          }
+        }
+      }
+    },
+    "中のスニペットごと削除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete with its snippets"
+          }
+        }
+      }
+    },
+    "中止" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "今" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "now"
+          }
+        }
+      }
+    },
+    "今すぐ同期" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync Now"
+          }
+        }
+      }
+    },
+    "今のクリップボード" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current clipboard"
+          }
+        }
+      }
+    },
+    "今のクリップボードの中身（{{クリップボード}}）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current clipboard contents ({{Clipboard}})"
+          }
+        }
+      }
+    },
+    "今の割り当てで、すべてのキー操作を A4 1 枚の PDF にまとめます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puts every shortcut, as currently assigned, on a single A4 PDF page."
+          }
+        }
+      }
+    },
+    "今の時刻（{{時刻}}）。{{時刻:HH:mm}} のように形を決められます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current time ({{Time}}). Set the format like {{Time:HH:mm}}"
+          }
+        }
+      }
+    },
+    "今後出さない" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Don’t show again"
+          }
+        }
+      }
+    },
+    "今日の日付" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Today’s date"
+          }
+        }
+      }
+    },
+    "今日の日付（{{日付}}）。{{日付:yyyy年M月d日}} のように形を決められます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Today’s date ({{Date}}). Set the format like {{Date:MMMM d, yyyy}}"
+          }
+        }
+      }
+    },
+    "今日使った回数" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uses today"
+          }
+        }
+      }
+    },
+    "件数" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items"
+          }
+        }
+      }
+    },
+    "件数の上限" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximum items"
+          }
+        }
+      }
+    },
+    "何のために使うか" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What it’s for"
+          }
+        }
+      }
+    },
+    "作り方" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to create one"
+          }
+        }
+      }
+    },
+    "作る" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create"
+          }
+        }
+      }
+    },
+    "作る前に" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before you start"
+          }
+        }
+      }
+    },
+    "使えるモデルを調べる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check available models"
+          }
+        }
+      }
+    },
+    "使っている容量" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Storage used"
+          }
+        }
+      }
+    },
+    "保存" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "保存の形の版" : {
+
+    },
+    "保存場所" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location"
+          }
+        }
+      }
+    },
+    "保存期間" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep for"
+          }
+        }
+      }
+    },
+    "保存期間と件数" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retention"
+          }
+        }
+      }
+    },
+    "修飾キーなしのキーは、検索欄が空のときだけ使います。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keys without modifiers work only when the search field is empty."
+          }
+        }
+      }
+    },
+    "修飾キーを押したまま、進めるキーを押すたびに1つ下へ進み、離すと貼ります。1回だけ押して離すと、パネルは開いたままです。途中で Esc を押すと何もせずに閉じます。" : {
+
+    },
+    "修飾キーを押したまま、進めるキーを押すたびに1つ下へ進み、離すと選んでいる項目を貼ります（1回だけなら1つ目）。貼らずにパネルを開いておくには、押したまま Space を押します。途中で Esc を押すと何もせずに閉じます。途中で下の「押したまま選ぶ途中のキー」を押すと、その形ですぐ貼ります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold the modifiers and press the advance key to move down one each time; release to paste the selected item (the first item after a single press). To keep the panel open without pasting, press Space while holding. Press Esc to close without doing anything. Press one of the “Keys while hold-selecting” below to paste in that form immediately."
+          }
+        }
+      }
+    },
+    "元に戻す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo"
+          }
+        }
+      }
+    },
+    "元のままにする" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep original"
+          }
+        }
+      }
+    },
+    "元の色" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original color"
+          }
+        }
+      }
+    },
+    "先に Google Cloud コンソールでプロジェクトを 1 つ作ります（名前は何でもよく、料金はかかりません）。そのあと AI Studio に戻って「API キーを作成」を押し、作ったプロジェクトを選んで「キーを作成」を押します。一覧に出ないときは「インポート」から選びます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First create a project in the Google Cloud console (any name; it’s free). Then go back to AI Studio, click “Create API key”, choose that project, and click “Create key”. If it isn’t listed, pick it from “Import”."
+          }
+        }
+      }
+    },
+    "先に並んでいる言語ほど優先されます。少なくとも1つは選んでください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Languages listed first take priority. Choose at least one."
+          }
+        }
+      }
+    },
+    "入れる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insert"
+          }
+        }
+      }
+    },
+    "入れるフォルダ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder"
+          }
+        }
+      }
+    },
+    "入れる文字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text to insert"
+          }
+        }
+      }
+    },
+    "入れ替える" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swap"
+          }
+        }
+      }
+    },
+    "入力ソースの切り替えと重なる可能性があります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "May conflict with input source switching."
+          }
+        }
+      }
+    },
+    "入力欄" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input field"
+          }
+        }
+      }
+    },
+    "入力欄はありません。貼るとそのまま入ります" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No input fields. It pastes as is."
+          }
+        }
+      }
+    },
+    "入力監視" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Monitoring"
+          }
+        }
+      }
+    },
+    "入力監視が未許可: ⌘⇧ を離しても貼りません…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Monitoring not allowed: releasing ⌘⇧ won’t paste…"
+          }
+        }
+      }
+    },
+    "入力監視が未許可のため、⌘⇧ を離しても貼りません" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Monitoring isn’t allowed, so releasing ⌘⇧ won’t paste"
+          }
+        }
+      }
+    },
+    "入力監視が許可されました。押したまま選んで貼る操作が使えます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Monitoring allowed. Hold-to-select is ready"
+          }
+        }
+      }
+    },
+    "入力監視の許可がないため止まっています（「権限」のページで許可できます）。パネルを開く操作は使えます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paused because Input Monitoring isn’t allowed (allow it on the Permissions page). Opening the panel still works."
+          }
+        }
+      }
+    },
+    "全体で効くキー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Global shortcuts"
+          }
+        }
+      }
+    },
+    "全体で効くキーには、⌘ ⌥ ⌃ ⇧ のどれかを含めてください（F キーを除く）。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Global shortcuts must include ⌘, ⌥, ⌃, or ⇧ (except F keys)."
+          }
+        }
+      }
+    },
+    "全角→半角" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full-width → half-width"
+          }
+        }
+      }
+    },
+    "全角の英数字と記号を半角にする" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convert full-width letters, digits, and symbols to half-width"
+          }
+        }
+      }
+    },
+    "最初に選ばれている形式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default format"
+          }
+        }
+      }
+    },
+    "最後に同期: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last synced: %@"
+          }
+        }
+      }
+    },
+    "最近のファイル" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent Files"
+          }
+        }
+      }
+    },
+    "切り抜き" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crop"
+          }
+        }
+      }
+    },
+    "切り抜く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crop"
+          }
+        }
+      }
+    },
+    "初めてのときは利用規約の画面が出ます。同意すると、キーが 1 つ自動で作られます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The first time, the terms of service appear. After you agree, a key is created automatically."
+          }
+        }
+      }
+    },
+    "初期の一覧に戻す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Default List"
+          }
+        }
+      }
+    },
+    "初期値つきの入力欄" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input field with default"
+          }
+        }
+      }
+    },
+    "初期値に戻す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset to Default"
+          }
+        }
+      }
+    },
+    "削除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "削除…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete…"
+          }
+        }
+      }
+    },
+    "前のタブ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous tab"
+          }
+        }
+      }
+    },
+    "前のフォルダ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous folder"
+          }
+        }
+      }
+    },
+    "前回の位置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last position"
+          }
+        }
+      }
+    },
+    "前後の空白を除く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trim whitespace"
+          }
+        }
+      }
+    },
+    "割り当てを外す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove shortcut"
+          }
+        }
+      }
+    },
+    "動いているアプリから足す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add from Running Apps"
+          }
+        }
+      }
+    },
+    "動いているアプリから追加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add from Running Apps"
+          }
+        }
+      }
+    },
+    "区切り（\\n で改行、\\t でタブ）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Separator (\\n for newline, \\t for tab)"
+          }
+        }
+      }
+    },
+    "半角→全角" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Half-width → full-width"
+          }
+        }
+      }
+    },
+    "単位の整形" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format units"
+          }
+        }
+      }
+    },
+    "取り消す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "句読点" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctuation"
+          }
+        }
+      }
+    },
+    "句読点と単位" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctuation and units"
+          }
+        }
+      }
+    },
+    "句読点の統一" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unify punctuation"
+          }
+        }
+      }
+    },
+    "句読点をそろえて貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste with unified punctuation"
+          }
+        }
+      }
+    },
+    "句読点をそろえる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unify punctuation"
+          }
+        }
+      }
+    },
+    "右側に詳しい表示を出す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show details on the right"
+          }
+        }
+      }
+    },
+    "合う文献（%@ で \\cite を貼る）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matching references (%@ pastes \\cite)"
+          }
+        }
+      }
+    },
+    "合う文献が見つかりませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No matching reference found"
+          }
+        }
+      }
+    },
+    "同期できませんでした: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t sync: %@"
+          }
+        }
+      }
+    },
+    "名前" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "名前を変える…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rename…"
+          }
+        }
+      }
+    },
+    "品質" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quality"
+          }
+        }
+      }
+    },
+    "四角" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rectangle"
+          }
+        }
+      }
+    },
+    "囲まない" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
+          }
+        }
+      }
+    },
+    "場所" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location"
+          }
+        }
+      }
+    },
+    "変える" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change"
+          }
+        }
+      }
+    },
+    "変換前" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before"
+          }
+        }
+      }
+    },
+    "変換前の文（%@ で貼る）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original text (%@ to paste)"
+          }
+        }
+      }
+    },
+    "変換前の文を貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste original text"
+          }
+        }
+      }
+    },
+    "変換後" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After"
+          }
+        }
+      }
+    },
+    "変更: 設定 → キー操作" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change: Settings → Shortcuts"
+          }
+        }
+      }
+    },
+    "外す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove"
+          }
+        }
+      }
+    },
+    "多くのアプリが使うキー（保存・閉じる・終了など）と重なります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflicts with keys many apps use (Save, Close, Quit, etc.)."
+          }
+        }
+      }
+    },
+    "多くのアプリの「スタイルを合わせて貼り付け」と重なる可能性があります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "May conflict with “Paste and Match Style” in many apps."
+          }
+        }
+      }
+    },
+    "大きい" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Large"
+          }
+        }
+      }
+    },
+    "大きく表示" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expand"
+          }
+        }
+      }
+    },
+    "大きさ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Size"
+          }
+        }
+      }
+    },
+    "大学や会社のアカウントでは、管理者が止めていて作れないことがあります。そのときは個人のアカウントで作ってください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "University or work accounts may be blocked by an administrator. If so, use a personal account."
+          }
+        }
+      }
+    },
+    "大学や会社のアカウントでログインしているかもしれません。右上のアイコンから個人のアカウントに切り替えてください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You may be signed in with a university or work account. Switch to a personal account from the icon at the top right."
+          }
+        }
+      }
+    },
+    "太さ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Width"
+          }
+        }
+      }
+    },
+    "学習済みモデルが入っていないので、画像処理で読みました（この知らせは今回だけです）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No trained model is installed, so image processing was used (shown only this once)"
+          }
+        }
+      }
+    },
+    "学習済みモデルが入っていません。画像処理で読みます。入れ方は docs/ACADEMIC.md を見てください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No trained model is installed; image processing will be used. See docs/ACADEMIC.md to install one."
+          }
+        }
+      }
+    },
+    "学習済みモデルで読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read with the trained model"
+          }
+        }
+      }
+    },
+    "学習済みモデルで読めなかったので、画像処理で読みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The trained model couldn’t read it, so image processing was used"
+          }
+        }
+      }
+    },
+    "定型文" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snippet"
+          }
+        }
+      }
+    },
+    "履歴" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History"
+          }
+        }
+      }
+    },
+    "履歴、スニペット、ほかのコピーの中身は送りません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History, snippets, and other copied content are never sent."
+          }
+        }
+      }
+    },
+    "履歴で ⌘S を押すか、設定の「スニペット」で登録できます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press ⌘S in History, or add them in Settings > Snippets"
+          }
+        }
+      }
+    },
+    "履歴に残っている秘密らしい項目を探す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find secret-looking items in history"
+          }
+        }
+      }
+    },
+    "履歴のデータベース" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History database"
+          }
+        }
+      }
+    },
+    "履歴のデータベースを開けませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t open the history database"
+          }
+        }
+      }
+    },
+    "履歴の画像の中の文字を読み取る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read text in history images"
+          }
+        }
+      }
+    },
+    "履歴はまだありません" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No history yet"
+          }
+        }
+      }
+    },
+    "履歴は変えずに、変換した文を貼ります。キーは「キー操作」のページで変えられます。すべて Mac の中だけで処理します。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pastes converted text without changing history. Change keys on the Shortcuts page. Everything is processed on your Mac."
+          }
+        }
+      }
+    },
+    "履歴をすべて消しますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete all history?"
+          }
+        }
+      }
+    },
+    "履歴をすべて消す…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete All History…"
+          }
+        }
+      }
+    },
+    "履歴を調べる間隔" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clipboard check interval"
+          }
+        }
+      }
+    },
+    "履歴を開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open History"
+          }
+        }
+      }
+    },
+    "左でフォルダかスニペットを選んでください" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select a folder or snippet on the left"
+          }
+        }
+      }
+    },
+    "幅" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Width"
+          }
+        }
+      }
+    },
+    "年齢の確認を求められる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’re asked to verify your age"
+          }
+        }
+      }
+    },
+    "引用キーの形" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citation key format"
+          }
+        }
+      }
+    },
+    "引用キーを作り直す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regenerate citation keys"
+          }
+        }
+      }
+    },
+    "引用キーを探す .bib" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".bib for citation keys"
+          }
+        }
+      }
+    },
+    "引用の命令" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citation command"
+          }
+        }
+      }
+    },
+    "形式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format"
+          }
+        }
+      }
+    },
+    "形式と軽量化" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format and compression"
+          }
+        }
+      }
+    },
+    "情報" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        }
+      }
+    },
+    "打ち合わせのお礼" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thanks for the meeting"
+          }
+        }
+      }
+    },
+    "押したあと、下の「種類のキー」で種類を選びます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After pressing it, choose a type with the “Type keys” below."
+          }
+        }
+      }
+    },
+    "押したまま %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold %@"
+          }
+        }
+      }
+    },
+    "押したまま選ぶ（逆向き）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold-to-select (reverse)"
+          }
+        }
+      }
+    },
+    "押したまま選ぶとき、もう片方の ⇧ も押すと上へ戻る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While hold-selecting, press the other ⇧ too to move up"
+          }
+        }
+      }
+    },
+    "押したまま選ぶ操作には、修飾キーが1つ以上必要です。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold-to-select needs at least one modifier key."
+          }
+        }
+      }
+    },
+    "押したまま選ぶ途中のキー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keys while hold-selecting"
+          }
+        }
+      }
+    },
+    "押したまま選んで貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold to select and paste"
+          }
+        }
+      }
+    },
+    "拡大表示" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expand"
+          }
+        }
+      }
+    },
+    "支払い方法を登録しなければ、料金はかかりません。無料枠は 1 日に使える回数が決まっています（Flash-Lite でおよそ 500 回、Flash でおよそ 20 回という情報があります）。今日使った回数は設定画面に出ます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Without a payment method there’s no charge. The free tier has a daily limit (reportedly about 500 for Flash-Lite and about 20 for Flash). Today’s usage is shown in Settings."
+          }
+        }
+      }
+    },
+    "改行" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Newline"
+          }
+        }
+      }
+    },
+    "改行を除く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove line breaks"
+          }
+        }
+      }
+    },
+    "数値と単位" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numbers and units"
+          }
+        }
+      }
+    },
+    "数値と単位をそろえて貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste with formatted units"
+          }
+        }
+      }
+    },
+    "数字キーを押して記録します。修飾キーなしの場合、検索欄が空のときだけ貼り付けに使います。" : {
+
+    },
+    "数字キーを押して記録します（初期値は ⌘1〜⌘9。数字だけで検索できるように）。修飾キーなしにした場合は、検索欄が空のときだけ貼り付けに使います。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press a digit key to record (default ⌘1–⌘9, so plain digits search). Without modifiers, digits paste only when the search field is empty."
+          }
+        }
+      }
+    },
+    "数式 → LaTeX" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formula → LaTeX"
+          }
+        }
+      }
+    },
+    "数式 → 記号の文字" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formula → symbols"
+          }
+        }
+      }
+    },
+    "数式の画像を LaTeX に直すとき、Google の Gemini に読ませるために使います。使うのは「研究向け」の「数式を読む方法」で「Gemini API」を選んだときだけです。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used to have Google’s Gemini read formula images into LaTeX. Only used when “Gemini API” is chosen under Research > Formula reading."
+          }
+        }
+      }
+    },
+    "数式の範囲をドラッグで選んでください（Esc でやめる）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag to select the formula (Esc to cancel)"
+          }
+        }
+      }
+    },
+    "数式をコピーする形" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formula copy format"
+          }
+        }
+      }
+    },
+    "数式を読み取れませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t read the formula"
+          }
+        }
+      }
+    },
+    "数式を読む方法" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formula reading"
+          }
+        }
+      }
+    },
+    "整えた文でクリップボードを差し替えます。元の文は履歴に残り、パネルで %@ を押すと貼れます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replaces the clipboard with the tidied text. The original stays in history and can be pasted with %@ in the panel."
+          }
+        }
+      }
+    },
+    "整形前の原文" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original before formatting"
+          }
+        }
+      }
+    },
+    "文を追加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Text"
+          }
+        }
+      }
+    },
+    "文字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        }
+      }
+    },
+    "文字が見つかりませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No text found"
+          }
+        }
+      }
+    },
+    "文字の読み取り" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text Recognition"
+          }
+        }
+      }
+    },
+    "文字は、入れたい場所を押して打ちます。" : {
+
+    },
+    "文字を入れたい場所を押してから打ちます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click where you want the text, then type."
+          }
+        }
+      }
+    },
+    "文字入力" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typing"
+          }
+        }
+      }
+    },
+    "文字数" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Characters"
+          }
+        }
+      }
+    },
+    "文献の情報を取っています…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fetching reference…"
+          }
+        }
+      }
+    },
+    "文献の情報を取れませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t fetch the reference"
+          }
+        }
+      }
+    },
+    "料金とデータの扱い" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pricing and data"
+          }
+        }
+      }
+    },
+    "新しいスニペット" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Snippet"
+          }
+        }
+      }
+    },
+    "新しいフォルダ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Folder"
+          }
+        }
+      }
+    },
+    "新しいフォルダの名前" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Folder Name"
+          }
+        }
+      }
+    },
+    "新しい履歴として保存" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save as New History Item"
+          }
+        }
+      }
+    },
+    "新しい履歴として保存しました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved as a new history item"
+          }
+        }
+      }
+    },
+    "日付" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date"
+          }
+        }
+      }
+    },
+    "明るい" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
+          }
+        }
+      }
+    },
+    "明るさ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brightness"
+          }
+        }
+      }
+    },
+    "時刻" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time"
+          }
+        }
+      }
+    },
+    "暗い" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark"
+          }
+        }
+      }
+    },
+    "暗号化" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encryption"
+          }
+        }
+      }
+    },
+    "暗号化しています（SQLCipher、鍵はキーチェーン）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encrypted (SQLCipher, key in Keychain)"
+          }
+        }
+      }
+    },
+    "暗号化できませんでした（鍵を取れません）。平文で開いています" : {
+
+    },
+    "更新 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updated %@"
+          }
+        }
+      }
+    },
+    "書き出しと読み込み" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export and Import"
+          }
+        }
+      }
+    },
+    "書き出しました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exported"
+          }
+        }
+      }
+    },
+    "書き出しました: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exported: %@"
+          }
+        }
+      }
+    },
+    "書き出す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export"
+          }
+        }
+      }
+    },
+    "書き出す…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export…"
+          }
+        }
+      }
+    },
+    "書き出せませんでした: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t export: %@"
+          }
+        }
+      }
+    },
+    "書き込み" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markup"
+          }
+        }
+      }
+    },
+    "書き込みをすべて消す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear All Markup"
+          }
+        }
+      }
+    },
+    "書式なし" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plain text"
+          }
+        }
+      }
+    },
+    "書式なしで貼り付け" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste as plain text"
+          }
+        }
+      }
+    },
+    "未割り当て: " : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unassigned: "
+          }
+        }
+      }
+    },
+    "未設定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not set"
+          }
+        }
+      }
+    },
+    "未許可" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not allowed"
+          }
+        }
+      }
+    },
+    "本当に消しますか？元には戻せません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Really delete? This can’t be undone."
+          }
+        }
+      }
+    },
+    "本文の「Vaswani et al. (2017)」のような文を選んで %@ を押すと、.bib から合う文献を探して \\%@{key} を貼ります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select text like “Vaswani et al. (2017)” and press %@ to find the matching entry in your .bib and paste \\%@{key}."
+          }
+        }
+      }
+    },
+    "検索" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search"
+          }
+        }
+      }
+    },
+    "検索欄で文字を消す操作と区別するため、修飾キーが必要です。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A modifier is required to distinguish it from deleting text in the search field."
+          }
+        }
+      }
+    },
+    "検索欄の文字消しと区別するため、修飾キーが必要です。" : {
+
+    },
+    "標準" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard"
+          }
+        }
+      }
+    },
+    "模型が入っていません。画像処理で読みます。" : {
+
+    },
+    "模型で読めなかったので、画像処理で読みました" : {
+
+    },
+    "模型を使います。" : {
+
+    },
+    "権限" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permissions"
+          }
+        }
+      }
+    },
+    "次のタブ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next tab"
+          }
+        }
+      }
+    },
+    "次のフォルダ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next folder"
+          }
+        }
+      }
+    },
+    "次の欄 ／ 貼り付け" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next field / paste"
+          }
+        }
+      }
+    },
+    "正確さ重視" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accurate"
+          }
+        }
+      }
+    },
+    "比率" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scale"
+          }
+        }
+      }
+    },
+    "消す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "消す項目（, で区切る）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fields to remove (comma-separated)"
+          }
+        }
+      }
+    },
+    "漏れたかもしれないときは、AI Studio でそのキーを消し、新しいキーを作ってください。この画面の「キーを消す」で、Mac からも消せます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If the key may have leaked, delete it in AI Studio and create a new one. “Delete key” here removes it from your Mac too."
+          }
+        }
+      }
+    },
+    "無制限" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlimited"
+          }
+        }
+      }
+    },
+    "無料で使っている間は、送った画像が Google のサービスの改善に使われ、人が見ることがあります。未発表の論文、査読中の原稿、秘密の資料の数式には使わないでください。そのような式は「この Mac の学習済みモデル」で読んでください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On the free tier, images you send may be used to improve Google’s services and may be seen by people. Don’t use it for formulas from unpublished papers, manuscripts under review, or confidential material. Read those with “Trained model on this Mac”."
+          }
+        }
+      }
+    },
+    "無料枠の回数を使い切っています。このアプリは別のモデルに替えて読み直し、それでも読めなければこの Mac の中で読みます。時間をおくと、また使えます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’ve used up the free tier. The app retries with another model, and if that fails it reads on this Mac. It works again after a while."
+          }
+        }
+      }
+    },
+    "無期限" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forever"
+          }
+        }
+      }
+    },
+    "現在の時刻" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current time"
+          }
+        }
+      }
+    },
+    "画像" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Images"
+          }
+        }
+      }
+    },
+    "画像と色" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Images & Colors"
+          }
+        }
+      }
+    },
+    "画像の上をドラッグして範囲を選びます" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag on the image to select an area"
+          }
+        }
+      }
+    },
+    "画像の中の文字" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text in image"
+          }
+        }
+      }
+    },
+    "画像の中の文字を貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste text in image"
+          }
+        }
+      }
+    },
+    "画像の保存期間" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep images for"
+          }
+        }
+      }
+    },
+    "画像の変換" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image conversion"
+          }
+        }
+      }
+    },
+    "画像の数式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image formula"
+          }
+        }
+      }
+    },
+    "画像もテキストと同じ期間にする" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep images as long as text"
+          }
+        }
+      }
+    },
+    "画像をコピーしました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied image"
+          }
+        }
+      }
+    },
+    "画像を読めませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t read the image"
+          }
+        }
+      }
+    },
+    "画像を追加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Image"
+          }
+        }
+      }
+    },
+    "画像を追加…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Image…"
+          }
+        }
+      }
+    },
+    "画像処理での数式の読み取りは、学習した模型を使わず、画像処理と字形の見本合わせで行います。TeX で組んだ数式（Latin Modern）に強く、手書きや込み入った式は苦手です。もう一方の形は履歴に残り、%@ で貼れます。" : {
+
+    },
+    "画像処理では自信をもって読めない式だけを、学習済みモデルで読みます（1式およそ 0.1 秒、初回は読み込みに数秒）。このモデルは pix2tex（LaTeX-OCR、MIT ライセンス）を Core ML に変換したものです。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only formulas that image processing can’t read confidently go to the trained model (about 0.1 s each; a few seconds to load the first time). The model is pix2tex (LaTeX-OCR, MIT License) converted to Core ML."
+          }
+        }
+      }
+    },
+    "画面から読み取った文字（⌃⌘S）も、PDF の改行を直す処理に通す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Also fix PDF line breaks in text read from the screen (⌃⌘S)"
+          }
+        }
+      }
+    },
+    "画面のロックと重なります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflicts with Lock Screen."
+          }
+        }
+      }
+    },
+    "画面の中央" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen center"
+          }
+        }
+      }
+    },
+    "画面の数式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen formula"
+          }
+        }
+      }
+    },
+    "画面の数式をコピー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy screen formula"
+          }
+        }
+      }
+    },
+    "画面の文字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen text"
+          }
+        }
+      }
+    },
+    "画面の文字（⌃⌘S）も PDF の改行修復に通す" : {
+
+    },
+    "画面の文字の読み取り（⌃⌘S）と、色のスポイトのために使います。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used for reading text on screen (⌃⌘S) and the color picker."
+          }
+        }
+      }
+    },
+    "画面の文字をコピー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy screen text"
+          }
+        }
+      }
+    },
+    "画面の範囲" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen area"
+          }
+        }
+      }
+    },
+    "画面の範囲から読む" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read from a screen area"
+          }
+        }
+      }
+    },
+    "画面共有のときに使います。オンの間は普段の履歴とピン留めを隠し、新しいコピーだけを別に記録します。オフにすると一時履歴を消して元に戻ります。メニューバーのアイコンがオレンジ色に変わります。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For screen sharing. While on, regular history and pins are hidden and new copies are recorded separately. Turning it off deletes the temporary history and restores the regular one. The menu bar icon turns orange."
+          }
+        }
+      }
+    },
+    "画面共有のときに使います。オンの間は普段の履歴とピン留めを隠し、新しいコピーだけを別に記録します。オフにすると一時履歴を消して元に戻ります。メニューバーのしるしがオレンジ色に変わります。" : {
+
+    },
+    "画面収録" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen Recording"
+          }
+        }
+      }
+    },
+    "登録" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "矢印" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrow"
+          }
+        }
+      }
+    },
+    "研究向け" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Research"
+          }
+        }
+      }
+    },
+    "研究向け: 変換して貼り付け" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Research: convert and paste"
+          }
+        }
+      }
+    },
+    "秘密らしい項目が %lld 件あります。消しますか？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Found %lld secret-looking items. Delete them?"
+          }
+        }
+      }
+    },
+    "種類" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type"
+          }
+        }
+      }
+    },
+    "種類で絞り込む" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter by type"
+          }
+        }
+      }
+    },
+    "種類のキー" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type keys"
+          }
+        }
+      }
+    },
+    "穴埋め：{{宛名}}、{{宛名:田中}}（初期値）、{{日付:yyyy/MM/dd}}、{{時刻:HH:mm}}、{{クリップボード}}" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fill-ins: {{Name}}, {{Name:Smith}} (default), {{date:yyyy-MM-dd}}, {{time:HH:mm}}, {{clipboard}}"
+          }
+        }
+      }
+    },
+    "穴埋めテンプレート" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fill-in templates"
+          }
+        }
+      }
+    },
+    "穴埋めを入れる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insert"
+          }
+        }
+      }
+    },
+    "空白" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Space"
+          }
+        }
+      }
+    },
+    "空行" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blank line"
+          }
+        }
+      }
+    },
+    "第%lld段階で有効" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enabled in stage %lld"
+          }
+        }
+      }
+    },
+    "精度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accuracy"
+          }
+        }
+      }
+    },
+    "精度を変えても、すでに読み取った画像は読み直しません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changing accuracy doesn’t re-read images already scanned."
+          }
+        }
+      }
+    },
+    "続ける" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "編集" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit"
+          }
+        }
+      }
+    },
+    "編集画面" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor"
+          }
+        }
+      }
+    },
+    "縦横の比を固定する" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep aspect ratio"
+          }
+        }
+      }
+    },
+    "署名" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signature"
+          }
+        }
+      }
+    },
+    "自分で決める" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom"
+          }
+        }
+      }
+    },
+    "色" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colors"
+          }
+        }
+      }
+    },
+    "色のスポイト" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color picker"
+          }
+        }
+      }
+    },
+    "色をコピーするときの形式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color copy format"
+          }
+        }
+      }
+    },
+    "色合い" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hue"
+          }
+        }
+      }
+    },
+    "表示" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Display"
+          }
+        }
+      }
+    },
+    "表示する件数" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items to show"
+          }
+        }
+      }
+    },
+    "複数選択 → 選んだ順に連結" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multi-select → join in order"
+          }
+        }
+      }
+    },
+    "見つかりませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not found"
+          }
+        }
+      }
+    },
+    "解除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove"
+          }
+        }
+      }
+    },
+    "記号の文字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbols"
+          }
+        }
+      }
+    },
+    "記号の文字（κ、σ² など）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbols (κ, σ², etc.)"
+          }
+        }
+      }
+    },
+    "記号の文字（κ、σ² など）にして貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste as symbols (κ, σ², etc.)"
+          }
+        }
+      }
+    },
+    "記録したキーを続けて2回押すと開きます。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens when the recorded key is pressed twice."
+          }
+        }
+      }
+    },
+    "記録する種類" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Types to record"
+          }
+        }
+      }
+    },
+    "記録には、起動・削除・誤りの情報だけを残し、コピーした内容は残しません。" : {
+
+    },
+    "記録に残すのは起動、削除、エラーの情報だけで、コピーした内容は残しません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The log records only launches, deletions, and errors—never copied content."
+          }
+        }
+      }
+    },
+    "記録を書き出す…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export Log…"
+          }
+        }
+      }
+    },
+    "設定…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings…"
+          }
+        }
+      }
+    },
+    "設定で「DOI や arXiv の番号から BibTeX を取る」がオフです" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Fetch BibTeX from DOI or arXiv IDs” is off in Settings"
+          }
+        }
+      }
+    },
+    "設定の「研究向け」で .bib ファイルを選んでください" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a .bib file in Settings > Research"
+          }
+        }
+      }
+    },
+    "設定全体" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All settings"
+          }
+        }
+      }
+    },
+    "設定画面の文字の大きさ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings text size"
+          }
+        }
+      }
+    },
+    "許可がない機能だけが止まり、ほかの機能は動き続けます。アプリを作り直すと許可が外れることがあります。その場合は一覧から ClipKeeper を一度消して、もう一度オンにしてください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only features without permission are paused; everything else keeps working. Rebuilding the app can reset permissions. If so, remove ClipKeeper from the list and turn it on again."
+          }
+        }
+      }
+    },
+    "許可する" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow"
+          }
+        }
+      }
+    },
+    "許可済み" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allowed"
+          }
+        }
+      }
+    },
+    "詳しく" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details"
+          }
+        }
+      }
+    },
+    "認識の精度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognition accuracy"
+          }
+        }
+      }
+    },
+    "読み取った数式を貼るとき（パネルから貼るときと、⌃⌘S でコピーするとき）は、貼り付けるアプリに合わせて、LaTeX にするか記号の文字にするかを選びます。一覧にないアプリでは、上の「数式をコピーする形」を使います。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When pasting a recognized formula (from the panel or when copying with ⌃⌘S), LaTeX or symbols is chosen to suit the target app. Apps not listed use the “Formula copy format” above."
+          }
+        }
+      }
+    },
+    "読み取った文字" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognized text"
+          }
+        }
+      }
+    },
+    "読み取った文字は検索に入ります。読み取りは Mac の中だけで行い、通信しません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognized text becomes searchable. Recognition runs entirely on your Mac with no network access."
+          }
+        }
+      }
+    },
+    "読み取る範囲をドラッグで選んでください（離すとき ⇧ で画像、⌥ で数式。Esc でやめる）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag to select an area (hold ⇧ on release for an image, ⌥ for a formula; Esc to cancel)"
+          }
+        }
+      }
+    },
+    "読み取る言語" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Languages"
+          }
+        }
+      }
+    },
+    "読み込みました" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imported"
+          }
+        }
+      }
+    },
+    "読み込みました（追加 %lld、更新 %lld、削除 %lld）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imported (%lld added, %lld updated, %lld deleted)"
+          }
+        }
+      }
+    },
+    "読み込む" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import"
+          }
+        }
+      }
+    },
+    "読み込む…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import…"
+          }
+        }
+      }
+    },
+    "読み込めませんでした（スニペットのファイルではないか、新しいバージョンのファイルです）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t import (not a snippet file, or from a newer version)"
+          }
+        }
+      }
+    },
+    "読み込めませんでした（スニペットのファイルではないか、新しい版のファイルです）" : {
+
+    },
+    "読み込めませんでした（形式が違うか、新しいバージョンの設定です）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t import (wrong format, or settings from a newer version)"
+          }
+        }
+      }
+    },
+    "読み込めませんでした（形式が違うか、新しい版の設定です）" : {
+
+    },
+    "調べています…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking…"
+          }
+        }
+      }
+    },
+    "調べられませんでした: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t check: %@"
+          }
+        }
+      }
+    },
+    "調整後" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjusted"
+          }
+        }
+      }
+    },
+    "貼らずにパネルを開いたまま" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep panel open without pasting"
+          }
+        }
+      }
+    },
+    "貼らずに開いたまま" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep open, don’t paste"
+          }
+        }
+      }
+    },
+    "貼り付け" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste"
+          }
+        }
+      }
+    },
+    "貼り付けと記録" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasting and Recording"
+          }
+        }
+      }
+    },
+    "貼り付けのあとにクリップボードを元に戻す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore clipboard after pasting"
+          }
+        }
+      }
+    },
+    "貼り付けるアプリごとの数式の形" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formula format per app"
+          }
+        }
+      }
+    },
+    "貼るときに聞く欄: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asked when pasting: %@"
+          }
+        }
+      }
+    },
+    "貼るとこうなります" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview when pasted"
+          }
+        }
+      }
+    },
+    "貼る直前に入力する欄（{{名前}}）。{{名前:初期値}} と書くと初期値が入ります" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A field you fill in right before pasting ({{Name}}). Write {{Name:default}} to set a default value."
+          }
+        }
+      }
+    },
+    "起動と表示" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startup and Appearance"
+          }
+        }
+      }
+    },
+    "込み入った式は「Gemini API」のほうが正しく読めます（API キーが必要）。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Gemini API” reads complex formulas more accurately (API key required)."
+          }
+        }
+      }
+    },
+    "追加…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add…"
+          }
+        }
+      }
+    },
+    "送るときも、キーは Google の API にだけ渡し、URL には入れません。このアプリの作者を含め、ほかのところへは送りません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key is sent only to Google’s API, never in a URL, and never to anyone else—including this app’s author."
+          }
+        }
+      }
+    },
+    "送るのは、読ませる数式の画像 1 枚だけです（送り先は Google の generativelanguage.googleapis.com）。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only the single formula image is sent (to Google’s generativelanguage.googleapis.com)."
+          }
+        }
+      }
+    },
+    "送るものと送らないもの" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What is and isn’t sent"
+          }
+        }
+      }
+    },
+    "透明度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opacity"
+          }
+        }
+      }
+    },
+    "途中で押すとすぐ貼る（⌃ なし）" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press while holding to paste now (no ⌃)"
+          }
+        }
+      }
+    },
+    "速さ重視" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast"
+          }
+        }
+      }
+    },
+    "道具" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tools"
+          }
+        }
+      }
+    },
+    "選ぶ…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose…"
+          }
+        }
+      }
+    },
+    "選んで貼り付け" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose and paste"
+          }
+        }
+      }
+    },
+    "選択（先頭で ↑ → ピン留め）" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select (↑ at top → pins)"
+          }
+        }
+      }
+    },
+    "選択中の項目を貼り付け" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste selected item"
+          }
+        }
+      }
+    },
+    "鍵はこの Mac のキーチェーンに置いています。次のものは暗号化されません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key is kept in this Mac’s Keychain. The following are not encrypted:"
+          }
+        }
+      }
+    },
+    "鍵を取り出せなかったため、暗号化せずに開いています" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t get the key, so the database is open without encryption"
+          }
+        }
+      }
+    },
+    "長く使われないキーは止められることがあります。新しいキーを作って入れ直してください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keys unused for a long time may be disabled. Create a new key and enter it again."
+          }
+        }
+      }
+    },
+    "閉じる" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "開く位置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open position"
+          }
+        }
+      }
+    },
+    "除外アプリ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluded Apps"
+          }
+        }
+      }
+    },
+    "除外するアプリ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluded apps"
+          }
+        }
+      }
+    },
+    "除外するアプリはありません" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No excluded apps"
+          }
+        }
+      }
+    },
+    "離したとき、選んでいる項目をいつも貼る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Always paste the selected item on release"
+          }
+        }
+      }
+    },
+    "項目を消す" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete item"
+          }
+        }
+      }
+    },
+    "題名" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Title"
+          }
+        }
+      }
+    },
+    "高さ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Height"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
