@@ -5,7 +5,8 @@ A keyboard-first clipboard manager for macOS, with extras for people who write p
 [日本語の説明はこちら](README.ja.md)
 
 ClipKeeper keeps a history of what you copy so you can search it and paste it again.
-Everything is stored only on your Mac, in an encrypted database.
+Your history is stored only on your Mac, in an encrypted database.
+Full-size images are saved as separate files, which are not encrypted.
 The interface is in English and Japanese and follows your Mac’s language.
 
 ## Features
